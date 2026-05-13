@@ -44,9 +44,9 @@ app.post("/api/games", (req, res) => {
   try {
     const { num_players } = req.body;
 
-    if (!num_players || num_players < 3 || num_players > 6) {
+    if (!num_players || num_players < 2 || num_players > 6) {
       return res.status(400).json({
-        error: "num_players must be between 3 and 6",
+        error: "num_players must be between 2 and 6",
       });
     }
 

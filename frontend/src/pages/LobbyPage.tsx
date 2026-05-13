@@ -119,6 +119,7 @@ export default function LobbyPage({ socket, userId, onGameCreated }: LobbyPagePr
                 onChange={(e) => setNumPlayers(parseInt(e.target.value))}
                 disabled={loading}
               >
+                <option value={2}>2 Players</option>
                 <option value={3}>3 Players</option>
                 <option value={4}>4 Players</option>
                 <option value={5}>5 Players</option>
