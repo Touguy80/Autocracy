@@ -312,9 +312,9 @@ export class AutocracyGame {
       event_type: "trade",
       details: {
         gave: give_type,
-        gave_count,
+        give_count,
         received: get_type,
-        received_count,
+        receive_count,
       },
       timestamp: new Date(),
     });

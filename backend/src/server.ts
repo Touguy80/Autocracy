@@ -224,9 +224,9 @@ app.post("/api/games/:gameId/trade", (req, res) => {
       player: player.name,
       trade: {
         gave: give_type,
-        gave_count,
+        give_count,
         received: get_type,
-        received_count: Math.floor(give_count / 5), // simplified
+        receive_count: Math.floor(give_count / 5), // simplified
       },
       status: game.getStatus(),
     });

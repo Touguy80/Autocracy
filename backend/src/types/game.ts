@@ -34,9 +34,9 @@ export enum HiddenBonusUsage {
 export interface MentorBoni {
   name: string;
   primary_type: string;
-  revealed_1: Record<InfluenceType, number>;
+  revealed_1: Record<string, number>;
   revealed_2: Record<string, number>;
-  hidden_1: Record<InfluenceType, number>;
+  hidden_1: Record<string, number>;
   hidden_2_card: string;
   hidden_2_usage: HiddenBonusUsage;
   value: number;
