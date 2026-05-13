@@ -1,0 +1,1686 @@
+{
+  "game_id": 6046,
+  "num_players": 4,
+  "start_time": "2026-05-13T12:52:54.533364",
+  "end_time": "2026-05-13T12:52:54.537730",
+  "total_turns": 365,
+  "winner": "Player 2",
+  "winner_mentor": "Rest Herdogun",
+  "reason": "win",
+  "events": [
+    {
+      "turn": 0,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 1
+      }
+    },
+    {
+      "turn": 1,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 2
+      }
+    },
+    {
+      "turn": 2,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 1
+      }
+    },
+    {
+      "turn": 3,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 1
+      }
+    },
+    {
+      "turn": 4,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 2
+      }
+    },
+    {
+      "turn": 5,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Fake News",
+        "target": "Player 4",
+        "defended": true,
+        "defense_type": "Fake News Defense"
+      }
+    },
+    {
+      "turn": 5,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 2
+      }
+    },
+    {
+      "turn": 6,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 2
+      }
+    },
+    {
+      "turn": 7,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 2
+      }
+    },
+    {
+      "turn": 8,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 8,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 2
+      }
+    },
+    {
+      "turn": 9,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 3
+      }
+    },
+    {
+      "turn": 10,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 3
+      }
+    },
+    {
+      "turn": 11,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Chantage",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 11,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 2
+      }
+    },
+    {
+      "turn": 12,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 3
+      }
+    },
+    {
+      "turn": 13,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "trade",
+      "details": {
+        "gave": "M\u00e9dia",
+        "gave_count": 1,
+        "received": "Industrie",
+        "received_count": 5
+      }
+    },
+    {
+      "turn": 13,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 14,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 17,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "mentor_reveal",
+      "details": {
+        "mentor": "Rest Herdogun",
+        "hidden_2_usage": "Piocher",
+        "types_owned": 2
+      }
+    },
+    {
+      "turn": 17,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 19,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 3
+      }
+    },
+    {
+      "turn": 21,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Chantage",
+        "target": "Player 4",
+        "defended": true,
+        "defense_type": "Chantage Defense"
+      }
+    },
+    {
+      "turn": 22,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 23,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 24,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "D\u00e9tournement",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 24,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Droits de Douane",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 26,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "trade",
+      "details": {
+        "gave": "M\u00e9dia",
+        "gave_count": 1,
+        "received": "Industrie",
+        "received_count": 5
+      }
+    },
+    {
+      "turn": 28,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "D\u00e9tournement",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 29,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "trade",
+      "details": {
+        "gave": "M\u00e9dia",
+        "gave_count": 2,
+        "received": "Justice",
+        "received_count": 1
+      }
+    },
+    {
+      "turn": 29,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 3
+      }
+    },
+    {
+      "turn": 30,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "mentor_reveal",
+      "details": {
+        "mentor": "Gigi Bing",
+        "hidden_2_usage": "Piocher",
+        "types_owned": 2
+      }
+    },
+    {
+      "turn": 30,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 32,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 33,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 34,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 36,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "trade",
+      "details": {
+        "gave": "M\u00e9dia",
+        "gave_count": 2,
+        "received": "Justice",
+        "received_count": 1
+      }
+    },
+    {
+      "turn": 40,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 40,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 3
+      }
+    },
+    {
+      "turn": 43,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 45,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Fake News",
+        "target": "Player 1",
+        "defended": true,
+        "defense_type": "Fake News Defense"
+      }
+    },
+    {
+      "turn": 51,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Destitution",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 59,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 62,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 62,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 63,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 65,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "trade",
+      "details": {
+        "gave": "Justice",
+        "gave_count": 2,
+        "received": "Arm\u00e9e",
+        "received_count": 1
+      }
+    },
+    {
+      "turn": 65,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 66,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Droits de Douane",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 67,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 72,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 80,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 85,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 88,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Espionnage",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 93,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Corruption",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 93,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 96,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9pression",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 96,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 103,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 105,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 108,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 112,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "trade",
+      "details": {
+        "gave": "Justice",
+        "gave_count": 2,
+        "received": "Arm\u00e9e",
+        "received_count": 1
+      }
+    },
+    {
+      "turn": 116,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 117,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 118,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 120,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Destitution",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 120,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 123,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Espionnage",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 124,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 124,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 127,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Corruption",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 131,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 136,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 139,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Espionnage",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 144,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 146,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 4",
+        "defended": true,
+        "defense_type": "Corruption Redirect"
+      }
+    },
+    {
+      "turn": 147,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 149,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Fake News",
+        "target": "Player 1",
+        "defended": true,
+        "defense_type": "Fake News Defense"
+      }
+    },
+    {
+      "turn": 149,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 150,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "D\u00e9tournement",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 151,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 153,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 157,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Fake News",
+        "target": "Player 4",
+        "defended": true,
+        "defense_type": "Fake News Defense"
+      }
+    },
+    {
+      "turn": 157,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Droits de Douane",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 158,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 3
+      }
+    },
+    {
+      "turn": 159,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "trade",
+      "details": {
+        "gave": "Industrie",
+        "gave_count": 5,
+        "received": "M\u00e9dia",
+        "received_count": 1
+      }
+    },
+    {
+      "turn": 159,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "D\u00e9tournement",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 161,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Chantage",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 161,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 162,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 167,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9pression",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 170,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Chantage",
+        "target": "Player 1",
+        "defended": true,
+        "defense_type": "Chantage Defense"
+      }
+    },
+    {
+      "turn": 170,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 172,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9pression",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 172,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 175,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 182,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 185,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 187,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 187,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 191,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 198,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 200,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 201,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 211,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 221,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Espionnage",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 221,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 228,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Droits de Douane",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 228,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 234,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 237,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 243,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 243,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 247,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 248,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Droits de Douane",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 250,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Corruption",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 254,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 264,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 269,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9pression",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 269,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 271,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 1",
+        "defended": true,
+        "defense_type": "Corruption Redirect"
+      }
+    },
+    {
+      "turn": 272,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 277,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 283,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 290,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 297,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 298,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 299,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 302,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Droits de Douane",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 303,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Destitution",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 306,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 307,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 310,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 315,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 328,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Chantage",
+        "target": "Player 4",
+        "defended": true,
+        "defense_type": "Chantage Defense"
+      }
+    },
+    {
+      "turn": 330,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 332,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Fake News",
+        "target": "Player 2",
+        "defended": true,
+        "defense_type": "Fake News Defense"
+      }
+    },
+    {
+      "turn": 334,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Chantage",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 334,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "D\u00e9tournement",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 335,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 336,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 341,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 343,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Corruption",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 344,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 344,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 346,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9pression",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 347,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 6
+      }
+    },
+    {
+      "turn": 349,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Nationalisation",
+        "target": "Player 4",
+        "defended": false
+      }
+    },
+    {
+      "turn": 350,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Fake News",
+        "target": "Player 4",
+        "defended": true,
+        "defense_type": "Fake News Defense"
+      }
+    },
+    {
+      "turn": 350,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 2,
+        "hand_size": 4
+      }
+    },
+    {
+      "turn": 351,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "mentor_reveal",
+      "details": {
+        "mentor": "Casimir Spoutnik",
+        "hidden_2_usage": "Piocher",
+        "types_owned": 3
+      }
+    },
+    {
+      "turn": 354,
+      "player_id": 2,
+      "player_name": "Player 3",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9pression",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 356,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "coup_bas_gain",
+      "details": {
+        "count": 1,
+        "hand_size": 5
+      }
+    },
+    {
+      "turn": 359,
+      "player_id": 3,
+      "player_name": "Player 4",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "Blocus",
+        "target": "Player 3",
+        "defended": false
+      }
+    },
+    {
+      "turn": 360,
+      "player_id": 0,
+      "player_name": "Player 1",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "R\u00e9volte",
+        "target": "Player 2",
+        "defended": false
+      }
+    },
+    {
+      "turn": 364,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "attack",
+      "details": {
+        "coup_bas": "D\u00e9tournement",
+        "target": "Player 1",
+        "defended": false
+      }
+    },
+    {
+      "turn": 365,
+      "player_id": 1,
+      "player_name": "Player 2",
+      "event_type": "trade",
+      "details": {
+        "gave": "Arm\u00e9e",
+        "gave_count": 2,
+        "received": "Politique",
+        "received_count": 1
+      }
+    }
+  ]
+}

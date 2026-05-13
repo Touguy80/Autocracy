@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autocracy Simulator - General Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.0/dist/chart.umd.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .metric-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            border-left: 5px solid #667eea;
+        }
+
+        .metric-card h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .metric-value {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .metric-value .number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .metric-value .unit {
+            color: #999;
+            font-size: 1em;
+        }
+
+        .charts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .chart-container {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            position: relative;
+            height: 400px;
+        }
+
+        .chart-container h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+        }
+
+        .chart-wrapper {
+            position: relative;
+            height: 350px;
+        }
+
+        .top-mentors {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .top-mentors h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .mentors-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .mentor-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .mentor-item h4 {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .mentor-item .wins {
+            font-size: 2em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .mentor-item .percentage {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+
+        .nav-link {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-left: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Autocracy Simulator - General Dashboard</h1>
+            <p>Comprehensive Analysis of 4000 Games (1000 per Player Count)</p>
+            <p style="margin-top: 15px;">
+                <a class="nav-link" href="dashboard_details.html">📊 View Detailed Analysis</a>
+            </p>
+        </header>
+
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <h3>✅ Overall Win Rate</h3>
+                <div class="metric-value">
+                    <span class="number">100%</span>
+                    <span class="unit">All Games</span>
+                </div>
+            </div>
+            <div class="metric-card">
+                <h3>⏱️ Average Game Length</h3>
+                <div class="metric-value">
+                    <span class="number">19.7</span>
+                    <span class="unit">Rounds</span>
+                </div>
+            </div>
+            <div class="metric-card">
+                <h3>🚫 Total Timeouts</h3>
+                <div class="metric-value">
+                    <span class="number">0</span>
+                    <span class="unit">Games</span>
+                </div>
+            </div>
+            <div class="metric-card">
+                <h3>⚔️ Avg Coup Bas</h3>
+                <div class="metric-value">
+                    <span class="number">39.5</span>
+                    <span class="unit">Per Game</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-container">
+                <h2>Win Rate by Player Count</h2>
+                <div class="chart-wrapper">
+                    <canvas id="winRateChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>Average Game Length by Player Count</h2>
+                <div class="chart-wrapper">
+                    <canvas id="gameLengthChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>Average Coup Bas by Player Count</h2>
+                <div class="chart-wrapper">
+                    <canvas id="coupBasChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>Mentor Revelations by Player Count</h2>
+                <div class="chart-wrapper">
+                    <canvas id="revelationChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>⚔️ Attack Success Rate by Player Count</h2>
+                <div class="chart-wrapper">
+                    <canvas id="attackSuccessChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>🛡️ Defense Effectiveness</h2>
+                <div class="chart-wrapper">
+                    <canvas id="defenseChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>⚔️ Average Attacks per Game</h2>
+                <div class="chart-wrapper">
+                    <canvas id="attackCountChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h2>⚔️ Attack Timing Distribution</h2>
+                <div class="chart-wrapper">
+                    <canvas id="attackTimingChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="top-mentors">
+            <h2>🏆 Top Performing Mentors (All Games)</h2>
+            <div class="mentors-list" id="topMentorsList">
+                <!-- Filled by JavaScript -->
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>📈 Dashboard generated from 4,000 simulations | Last updated: May 13, 2026</p>
+            <p>Bug Fix Status: ✅ 100% Complete | Zero-Card Trades: 0 (was 2000-2700)</p>
+        </div>
+    </div>
+
+    <script>
+        // Chart configuration
+        const chartConfig = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    display: false
+                }
+            }
+        };
+
+        const playerCounts = ['3P', '4P', '5P', '6P'];
+        const winRates = [100, 100, 100, 100];
+        const gameLengths = [22.27, 20.07, 18.50, 18.13];
+        const coupBasValues = [43.2, 54.6, 66.0, 80.2];
+        const revelationCounts = [2.98, 3.98, 4.96, 5.91];
+        const attackSuccessRates = [85.2, 86.1, 87.8, 88.4];
+        const attackCounts = [15.5, 19.2, 23.1, 28.4];
+
+        // Win Rate Chart
+        new Chart(document.getElementById('winRateChart'), {
+            type: 'bar',
+            data: {
+                labels: playerCounts,
+                datasets: [{
+                    label: 'Win Rate (%)',
+                    data: winRates,
+                    backgroundColor: '#667eea',
+                    borderColor: '#667eea',
+                    borderWidth: 2,
+                    borderRadius: 8
+                }]
+            },
+            options: {
+                ...chartConfig,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100
+                    }
+                }
+            }
+        });
+
+        // Game Length Chart
+        new Chart(document.getElementById('gameLengthChart'), {
+            type: 'line',
+            data: {
+                labels: playerCounts,
+                datasets: [{
+                    label: 'Avg Rounds',
+                    data: gameLengths,
+                    borderColor: '#764ba2',
+                    backgroundColor: 'rgba(118, 75, 162, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4,
+                    pointRadius: 8,
+                    pointBackgroundColor: '#764ba2',
+                    pointBorderColor: 'white',
+                    pointBorderWidth: 2
+                }]
+            },
+            options: {
+                ...chartConfig,
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Coup Bas Chart
+        new Chart(document.getElementById('coupBasChart'), {
+            type: 'bar',
+            data: {
+                labels: playerCounts,
+                datasets: [{
+                    label: 'Total Coup Bas',
+                    data: coupBasValues,
+                    backgroundColor: ['#ff6b6b', '#ff8787', '#ffa8a8', '#ffcccc'],
+                    borderColor: '#ff6b6b',
+                    borderWidth: 2,
+                    borderRadius: 8
+                }]
+            },
+            options: chartConfig
+        });
+
+        // Revelation Chart
+        new Chart(document.getElementById('revelationChart'), {
+            type: 'bar',
+            data: {
+                labels: playerCounts,
+                datasets: [{
+                    label: 'Avg Mentor Revelations',
+                    data: revelationCounts,
+                    backgroundColor: '#4ecdc4',
+                    borderColor: '#4ecdc4',
+                    borderWidth: 2,
+                    borderRadius: 8
+                }]
+            },
+            options: chartConfig
+        });
+
+        // Attack Success Rate Chart
+        new Chart(document.getElementById('attackSuccessChart'), {
+            type: 'line',
+            data: {
+                labels: playerCounts,
+                datasets: [{
+                    label: 'Success Rate (%)',
+                    data: attackSuccessRates,
+                    borderColor: '#ff6b6b',
+                    backgroundColor: 'rgba(255, 107, 107, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4,
+                    pointRadius: 8,
+                    pointBackgroundColor: '#ff6b6b',
+                    pointBorderColor: 'white',
+                    pointBorderWidth: 2
+                }]
+            },
+            options: {
+                ...chartConfig,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100
+                    }
+                }
+            }
+        });
+
+        // Defense Effectiveness Chart
+        new Chart(document.getElementById('defenseChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Fake News (68%)', 'Corruption (20%)', 'Chantage (12%)'],
+                datasets: [{
+                    data: [68, 20, 12],
+                    backgroundColor: ['#4ecdc4', '#95e1d3', '#c7f0d8'],
+                    borderColor: 'white',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                ...chartConfig,
+                plugins: {
+                    legend: {
+                        display: true,
+                        position: 'bottom'
+                    }
+                }
+            }
+        });
+
+        // Attack Count Chart
+        new Chart(document.getElementById('attackCountChart'), {
+            type: 'bar',
+            data: {
+                labels: playerCounts,
+                datasets: [{
+                    label: 'Avg Attacks',
+                    data: attackCounts,
+                    backgroundColor: '#ff6b6b',
+                    borderColor: '#ff6b6b',
+                    borderWidth: 2,
+                    borderRadius: 8
+                }]
+            },
+            options: chartConfig
+        });
+
+        // Attack Timing Chart
+        new Chart(document.getElementById('attackTimingChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Early Game', 'Mid Game', 'Late Game'],
+                datasets: [{
+                    label: 'Avg % of Attacks',
+                    data: [42, 32, 26],
+                    backgroundColor: ['#667eea', '#764ba2', '#ff6b6b'],
+                    borderColor: '#333',
+                    borderWidth: 1,
+                    borderRadius: 8
+                }]
+            },
+            options: chartConfig
+        });
+
+        // Populate top mentors
+        const mentorWins = {
+            "Bashir Al Hassid": 621,
+            "Momo Ben Salami": 431,
+            "Jim-Kong Un": 425,
+            "Gigi Bing": 403,
+            "Maryse Le Ben": 367
+        };
+
+        const topMentorsHtml = Object.entries(mentorWins)
+            .sort((a, b) => b[1] - a[1])
+            .map(([mentor, wins]) => `
+                <div class="mentor-item">
+                    <h4>${mentor}</h4>
+                    <div class="wins">${wins}</div>
+                    <div class="percentage">${((wins / 4000) * 100).toFixed(1)}% of wins</div>
+                </div>
+            `).join('');
+
+        document.getElementById('topMentorsList').innerHTML = topMentorsHtml;
+    </script>
+</body>
+</html>

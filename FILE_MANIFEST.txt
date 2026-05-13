@@ -1,0 +1,152 @@
+AUTOCRACY PROJECT - FILE MANIFEST
+Created: 2026-05-12
+================================================================================
+
+NEW CLEAN REFERENCE FILES CREATED:
+================================================================================
+
+1. GAME_RULES.md (4.4 KB)
+   - Complete ruleset from Notion "Règles" page
+   - Turn structure, influence calculation, trading mechanics
+   - Coup Bas effects and defense mechanics
+   - Win conditions and game flow
+
+2. MENTORS_BONUSES.md (2.7 KB)
+   - All 12 mentors with revealed and hidden bonuses
+   - Table format for quick reference
+   - Explanation of bonus mechanics
+
+3. DICE_CONFIGURATION.md (1.4 KB)
+   - Die 1: 5 Industrie, 2 Media, 2 Justice, 2 Coup Bas, 1 Politique
+   - Die 2: 5 Industrie, 3 Media, 2 Justice, 1 Coup Bas, 1 Armée
+   - Strategic analysis of dice outcomes
+   - Combined probability calculations
+
+4. COUP_BAS_CARDS.md (4.2 KB)
+   - All 12 dirty trick cards with descriptions
+   - Play conditions and defense mechanics
+   - Strategic categories (stealing, protection, disruption)
+   - Card quantities and effects
+
+5. INFLUENCE_CARDS.md (2.3 KB)
+   - Card distribution (60 Industrie, 24 Média, 18 Justice, 12 Armée, 6 Politique)
+   - Exchange rates and trading hierarchy
+   - Strategic notes on each card type
+   - Deck exhaustion implications
+
+6. MENTOR_BONUS_MECHANICS.md (5.3 KB)
+   - Deep dive into mentor revelation timing
+   - Hidden bonus usage categories (Piocher, Permanent, Utiliser à la révélation)
+   - Strategic mentor analysis
+   - Early vs. late revelation timing considerations
+
+7. README.md (3.8 KB)
+   - Project overview
+   - Quick reference guide
+   - File organization guide
+   - Next steps for implementation
+
+8. CLEANUP_GUIDE.md (7.0 KB)
+   - Identifies files to delete (258K of obsolete files)
+   - Lists analysis docs, old simulators, and debug scripts
+   - Cleanup recommendations and safety notes
+
+9. FILE_MANIFEST.txt (this file)
+   - Index of all created/modified files
+   - Quick reference to project structure
+
+================================================================================
+SIMULATOR CODE CREATED:
+================================================================================
+
+10. simulator.py (17 KB)
+    - Complete game implementation
+    - Features:
+      ✅ Mentor distribution system
+      ✅ Dice rolling mechanics (both dice, correct faces)
+      ✅ Influence gain calculation (cards/2, rounded down)
+      ✅ Reserve management with depletion
+      ✅ Coup Bas deck management
+      ✅ Win condition checking
+      ✅ Multi-game statistics collection
+
+    Running: python3 -u simulator.py
+    Output: Game logs + 100-game statistics
+
+    TODO (future enhancements):
+    - Trading mechanics (exchange rates)
+    - Coup Bas attack/defense effects
+    - Mentor revelation strategies
+    - AI player strategies
+
+================================================================================
+SOURCE DATA FILES:
+================================================================================
+
+11. mentors.csv
+    - Mentor data source file
+    - Used for mentors.csv update (Notion database)
+
+================================================================================
+ORGANIZATION SUMMARY:
+================================================================================
+
+Reference Documents:        6 files (consolidated from Notion)
+Game Rules:                 Complete and cross-referenced
+Simulation Code:            1 main simulator with extensible design
+Source Data:                1 CSV file
+Documentation:              2 guides (README, cleanup)
+Project Manifest:           This file
+
+Total New/Updated:          10+ files
+Total Cleaned/Organized:    Consolidation of Notion pages into markdown
+
+================================================================================
+USAGE QUICK REFERENCE:
+================================================================================
+
+To understand the game:
+  1. Start with README.md (overview)
+  2. Read GAME_RULES.md (rules)
+  3. Check MENTORS_BONUSES.md (starting cards)
+  4. Reference DICE_CONFIGURATION.md (probabilities)
+
+To run simulations:
+  $ python3 -u simulator.py
+  (Shows one game + 100-game statistics)
+
+To clean up old files:
+  See CLEANUP_GUIDE.md for safe deletion recommendations
+
+================================================================================
+NOTION DATABASE UPDATE:
+================================================================================
+
+Mentors Database (35d465fcd38b809fa4c0e8f7ef38dd74)
+- Synchronized with mentors.csv
+- All mentor data up to date
+- View: https://www.notion.so/35d465fcd38b81e2ade7000c8af42df7
+
+================================================================================
+PROJECT READINESS:
+================================================================================
+
+✅ Complete rules consolidated from Notion
+✅ All 12 mentors fully documented
+✅ Game components (dice, coup bas, influence) catalogued
+✅ Reference files cross-linked
+✅ Simulation engine functional and extensible
+✅ Ready for: trading mechanics, AI strategies, balance testing
+
+================================================================================
+Files ready for archive/deletion (258K):
+- Old simulator versions (*simulator*.py)
+- Debug scripts (debug_*.py, test_*.py, analyze_*.py)
+- Historical analysis (*ANALYSIS*.md, *DISCUSSION*.md)
+- Feature implementation notes (*IMPLEMENTATION*.md)
+- Status updates (*STATUS*.md, *SUMMARY*.md)
+- Obsolete guides (QUICK_START_GUIDE.md, etc.)
+
+See CLEANUP_GUIDE.md for full list and safe cleanup instructions.
+
+================================================================================

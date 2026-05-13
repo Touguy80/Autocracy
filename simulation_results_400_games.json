@@ -1,0 +1,3648 @@
+{
+  "simulations": [
+    {
+      "sim_id": 0,
+      "num_players": 5,
+      "winner": "Gigi Bing",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 1,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 30,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 2,
+      "num_players": 4,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 1,
+      "turns": 41,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 3,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 43,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 4,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 52,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 5,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 1,
+      "turns": 46,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 6,
+      "num_players": 5,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 4,
+      "turns": 79,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 7,
+      "num_players": 5,
+      "winner": "Xavier Mayday",
+      "winner_id": 3,
+      "turns": 48,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 8,
+      "num_players": 5,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 3,
+      "turns": 73,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 9,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 10,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 0,
+      "turns": 40,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 11,
+      "num_players": 3,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 28,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 12,
+      "num_players": 3,
+      "winner": "Viktoror Ban",
+      "winner_id": 1,
+      "turns": 49,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 13,
+      "num_players": 6,
+      "winner": "Gigi Bing",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 14,
+      "num_players": 6,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 15,
+      "num_players": 4,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 44,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 16,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 5,
+      "turns": 65,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 17,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 2,
+      "turns": 52,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 18,
+      "num_players": 5,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 2,
+      "turns": 87,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 19,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 41,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 20,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 5,
+      "turns": 77,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 21,
+      "num_players": 4,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 52,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 22,
+      "num_players": 3,
+      "winner": "Ronald Dumb",
+      "winner_id": 1,
+      "turns": 31,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 23,
+      "num_players": 6,
+      "winner": "Ronald Dumb",
+      "winner_id": 4,
+      "turns": 46,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 24,
+      "num_players": 4,
+      "winner": "Rest Herdogun",
+      "winner_id": 2,
+      "turns": 46,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 25,
+      "num_players": 3,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 500,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 26,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 0,
+      "turns": 42,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 27,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 73,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 28,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 106,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 29,
+      "num_players": 5,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 30,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 103,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 31,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 4,
+      "turns": 94,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 32,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 69,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 33,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 68,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 34,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 35,
+      "num_players": 4,
+      "winner": "Jim-Kong Un",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 36,
+      "num_players": 3,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 37,
+      "num_players": 6,
+      "winner": "Melon Lust",
+      "winner_id": 3,
+      "turns": 87,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 38,
+      "num_players": 6,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 5,
+      "turns": 59,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 39,
+      "num_players": 3,
+      "winner": "Jim-Kong Un",
+      "winner_id": 2,
+      "turns": 38,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 40,
+      "num_players": 3,
+      "winner": "Rest Herdogun",
+      "winner_id": 0,
+      "turns": 39,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 41,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 3,
+      "turns": 45,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 42,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 3,
+      "turns": 43,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 43,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 50,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 44,
+      "num_players": 3,
+      "winner": "Borgia Muloni",
+      "winner_id": 2,
+      "turns": 32,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 45,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 55,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 46,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 0,
+      "turns": 32,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 47,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 48,
+      "num_players": 3,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 31,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 49,
+      "num_players": 4,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 2,
+      "turns": 62,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 50,
+      "num_players": 3,
+      "winner": "Ronald Dumb",
+      "winner_id": 1,
+      "turns": 22,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 51,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 0,
+      "turns": 40,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 52,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 25,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 53,
+      "num_players": 4,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 54,
+      "num_players": 4,
+      "winner": "Jim-Kong Un",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 55,
+      "num_players": 6,
+      "winner": "Rest Herdogun",
+      "winner_id": 5,
+      "turns": 65,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 56,
+      "num_players": 4,
+      "winner": "Gigi Bing",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 57,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 3,
+      "turns": 43,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 58,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 1,
+      "turns": 31,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 59,
+      "num_players": 4,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 1,
+      "turns": 101,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 60,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 61,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 62,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 79,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 63,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 1,
+      "turns": 26,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 64,
+      "num_players": 5,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 1,
+      "turns": 96,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 65,
+      "num_players": 5,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 26,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 66,
+      "num_players": 5,
+      "winner": "Gigi Bing",
+      "winner_id": 1,
+      "turns": 66,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 67,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 68,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 2,
+      "turns": 78,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 69,
+      "num_players": 3,
+      "winner": "Gigi Bing",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 70,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 0,
+      "turns": 80,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 71,
+      "num_players": 4,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 50,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 72,
+      "num_players": 6,
+      "winner": "Rest Herdogun",
+      "winner_id": 5,
+      "turns": 53,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 73,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 28,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 74,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 3,
+      "turns": 27,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 75,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 5,
+      "turns": 101,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 76,
+      "num_players": 6,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 78,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 77,
+      "num_players": 5,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 3,
+      "turns": 63,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 78,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 3,
+      "turns": 53,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 79,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 2,
+      "turns": 78,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 80,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 81,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 2,
+      "turns": 122,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 82,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 5,
+      "turns": 47,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 83,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 142,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 84,
+      "num_players": 3,
+      "winner": "Rest Herdogun",
+      "winner_id": 1,
+      "turns": 43,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 85,
+      "num_players": 6,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 4,
+      "turns": 58,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 86,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 33,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 87,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 49,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 88,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 66,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 89,
+      "num_players": 4,
+      "winner": "Melon Lust",
+      "winner_id": 3,
+      "turns": 55,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 90,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 3,
+      "turns": 75,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 91,
+      "num_players": 5,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 3,
+      "turns": 43,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 92,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 0,
+      "turns": 75,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 93,
+      "num_players": 5,
+      "winner": "Jim-Kong Un",
+      "winner_id": 3,
+      "turns": 73,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 94,
+      "num_players": 6,
+      "winner": "Melon Lust",
+      "winner_id": 4,
+      "turns": 82,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 95,
+      "num_players": 4,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 3,
+      "turns": 43,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 96,
+      "num_players": 6,
+      "winner": "Momo Ben Salami",
+      "winner_id": 2,
+      "turns": 146,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 97,
+      "num_players": 4,
+      "winner": "Melon Lust",
+      "winner_id": 1,
+      "turns": 45,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 98,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 34,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 99,
+      "num_players": 3,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 41,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 100,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 74,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 101,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 83,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 102,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 51,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 103,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 46,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 104,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 0,
+      "turns": 44,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 105,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 0,
+      "turns": 85,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 106,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 2,
+      "turns": 29,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 107,
+      "num_players": 3,
+      "winner": "Ronald Dumb",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 108,
+      "num_players": 5,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 2,
+      "turns": 47,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 109,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 73,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 110,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 1,
+      "turns": 25,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 111,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 51,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 112,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 2,
+      "turns": 50,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 113,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 99,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 114,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 3,
+      "turns": 78,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 115,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 49,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 116,
+      "num_players": 6,
+      "winner": "Momo Ben Salami",
+      "winner_id": 0,
+      "turns": 84,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 117,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 41,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 118,
+      "num_players": 5,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 2,
+      "turns": 52,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 119,
+      "num_players": 3,
+      "winner": "Xavier Mayday",
+      "winner_id": 2,
+      "turns": 38,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 120,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 2,
+      "turns": 104,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 121,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 2,
+      "turns": 50,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 122,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 40,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 123,
+      "num_players": 3,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 124,
+      "num_players": 4,
+      "winner": "Rest Herdogun",
+      "winner_id": 3,
+      "turns": 67,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 125,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 42,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 126,
+      "num_players": 6,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 2,
+      "turns": 80,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 127,
+      "num_players": 4,
+      "winner": "Viktoror Ban",
+      "winner_id": 1,
+      "turns": 65,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 128,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 43,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 129,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 5,
+      "turns": 77,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 130,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 25,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 131,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 0,
+      "turns": 44,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 132,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 3,
+      "turns": 75,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 133,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 38,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 134,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 65,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 135,
+      "num_players": 3,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 500,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 136,
+      "num_players": 6,
+      "winner": "Melon Lust",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 137,
+      "num_players": 6,
+      "winner": "Melon Lust",
+      "winner_id": 5,
+      "turns": 71,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 138,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 139,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 1,
+      "turns": 29,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 140,
+      "num_players": 4,
+      "winner": "Melon Lust",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 141,
+      "num_players": 4,
+      "winner": "Maryse Le Ben",
+      "winner_id": 1,
+      "turns": 37,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 142,
+      "num_players": 6,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 5,
+      "turns": 65,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 143,
+      "num_players": 6,
+      "winner": "Momo Ben Salami",
+      "winner_id": 5,
+      "turns": 65,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 144,
+      "num_players": 3,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 2,
+      "turns": 53,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 145,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 1,
+      "turns": 500,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 146,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 147,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 31,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 148,
+      "num_players": 6,
+      "winner": "Viktoror Ban",
+      "winner_id": 4,
+      "turns": 40,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 149,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 2,
+      "turns": 52,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 150,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 3,
+      "turns": 47,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 151,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 152,
+      "num_players": 5,
+      "winner": "Gigi Bing",
+      "winner_id": 2,
+      "turns": 57,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 153,
+      "num_players": 5,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 70,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 154,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 155,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 2,
+      "turns": 82,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 156,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 0,
+      "turns": 27,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 157,
+      "num_players": 5,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 0,
+      "turns": 50,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 158,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 67,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 159,
+      "num_players": 5,
+      "winner": "Xavier Mayday",
+      "winner_id": 3,
+      "turns": 58,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 160,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 4,
+      "turns": 94,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 161,
+      "num_players": 4,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 30,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 162,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 1,
+      "turns": 51,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 163,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 47,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 164,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 23,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 165,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 39,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 166,
+      "num_players": 6,
+      "winner": "Maryse Le Ben",
+      "winner_id": 1,
+      "turns": 67,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 167,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 0,
+      "turns": 56,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 168,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 33,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 169,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 500,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 170,
+      "num_players": 5,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 171,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 4,
+      "turns": 64,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 172,
+      "num_players": 5,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 55,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 173,
+      "num_players": 6,
+      "winner": "Viktoror Ban",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 174,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 3,
+      "turns": 47,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 175,
+      "num_players": 4,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 28,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 176,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 77,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 177,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 1,
+      "turns": 101,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 178,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 5,
+      "turns": 89,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 179,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 180,
+      "num_players": 4,
+      "winner": "Melon Lust",
+      "winner_id": 2,
+      "turns": 46,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 181,
+      "num_players": 3,
+      "winner": "Momo Ben Salami",
+      "winner_id": 2,
+      "turns": 26,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 182,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 2,
+      "turns": 29,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 183,
+      "num_players": 4,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 184,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 185,
+      "num_players": 6,
+      "winner": "Melon Lust",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 186,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 187,
+      "num_players": 6,
+      "winner": "Melon Lust",
+      "winner_id": 4,
+      "turns": 124,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 188,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 0,
+      "turns": 68,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 189,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 41,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 190,
+      "num_players": 5,
+      "winner": "Xavier Mayday",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 191,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 2,
+      "turns": 50,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 192,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 57,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 193,
+      "num_players": 5,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 1,
+      "turns": 66,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 194,
+      "num_players": 3,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 28,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 195,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 3,
+      "turns": 38,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 196,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 197,
+      "num_players": 3,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 42,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 198,
+      "num_players": 4,
+      "winner": "Gigi Bing",
+      "winner_id": 0,
+      "turns": 32,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 199,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 200,
+      "num_players": 6,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 201,
+      "num_players": 4,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 202,
+      "num_players": 5,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 4,
+      "turns": 54,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 203,
+      "num_players": 5,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 4,
+      "turns": 74,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 204,
+      "num_players": 6,
+      "winner": "Maryse Le Ben",
+      "winner_id": 4,
+      "turns": 64,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 205,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 1,
+      "turns": 37,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 206,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 207,
+      "num_players": 3,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 39,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 208,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 4,
+      "turns": 59,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 209,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 2,
+      "turns": 35,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 210,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 55,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 211,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 46,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 212,
+      "num_players": 3,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 500,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 213,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 3,
+      "turns": 57,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 214,
+      "num_players": 4,
+      "winner": "Jim-Kong Un",
+      "winner_id": 2,
+      "turns": 38,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 215,
+      "num_players": 6,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 3,
+      "turns": 57,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 216,
+      "num_players": 6,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 43,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 217,
+      "num_players": 6,
+      "winner": "Maryse Le Ben",
+      "winner_id": 3,
+      "turns": 81,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 218,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 1,
+      "turns": 41,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 219,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 3,
+      "turns": 57,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 220,
+      "num_players": 4,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 58,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 221,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 42,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 222,
+      "num_players": 4,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 3,
+      "turns": 75,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 223,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 57,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 224,
+      "num_players": 5,
+      "winner": "Jim-Kong Un",
+      "winner_id": 3,
+      "turns": 148,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 225,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 5,
+      "turns": 47,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 226,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 4,
+      "turns": 49,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 227,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 51,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 228,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 3,
+      "turns": 47,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 229,
+      "num_players": 5,
+      "winner": "Jim-Kong Un",
+      "winner_id": 3,
+      "turns": 53,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 230,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 231,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 65,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 232,
+      "num_players": 3,
+      "winner": "Rest Herdogun",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 233,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 1,
+      "turns": 81,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 234,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 0,
+      "turns": 75,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 235,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 1,
+      "turns": 40,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 236,
+      "num_players": 3,
+      "winner": "Jim-Kong Un",
+      "winner_id": 0,
+      "turns": 33,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 237,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 238,
+      "num_players": 5,
+      "winner": "Maryse Le Ben",
+      "winner_id": 1,
+      "turns": 71,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 239,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 81,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 240,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 3,
+      "turns": 47,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 241,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 2,
+      "turns": 92,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 242,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 49,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 243,
+      "num_players": 4,
+      "winner": "Rest Herdogun",
+      "winner_id": 2,
+      "turns": 54,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 244,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 0,
+      "turns": 65,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 245,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 69,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 246,
+      "num_players": 5,
+      "winner": "Maryse Le Ben",
+      "winner_id": 2,
+      "turns": 67,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 247,
+      "num_players": 3,
+      "winner": "Momo Ben Salami",
+      "winner_id": 2,
+      "turns": 38,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 248,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 4,
+      "turns": 44,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 249,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 250,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 2,
+      "turns": 46,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 251,
+      "num_players": 6,
+      "winner": "Momo Ben Salami",
+      "winner_id": 5,
+      "turns": 59,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 252,
+      "num_players": 3,
+      "winner": "Viktoror Ban",
+      "winner_id": 1,
+      "turns": 34,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 253,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 52,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 254,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 2,
+      "turns": 26,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 255,
+      "num_players": 6,
+      "winner": "Gigi Bing",
+      "winner_id": 4,
+      "turns": 70,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 256,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 64,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 257,
+      "num_players": 3,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 33,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 258,
+      "num_players": 3,
+      "winner": "Jim-Kong Un",
+      "winner_id": 2,
+      "turns": 41,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 259,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 4,
+      "turns": 49,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 260,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 0,
+      "turns": 66,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 261,
+      "num_players": 5,
+      "winner": "Maryse Le Ben",
+      "winner_id": 1,
+      "turns": 76,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 262,
+      "num_players": 5,
+      "winner": "Jim-Kong Un",
+      "winner_id": 3,
+      "turns": 78,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 263,
+      "num_players": 5,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 4,
+      "turns": 69,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 264,
+      "num_players": 4,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 1,
+      "turns": 65,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 265,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 46,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 266,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 64,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 267,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 4,
+      "turns": 39,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 268,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 82,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 269,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 59,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 270,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 98,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 271,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 65,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 272,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 44,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 273,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 4,
+      "turns": 88,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 274,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 1,
+      "turns": 41,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 275,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 2,
+      "turns": 44,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 276,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 3,
+      "turns": 55,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 277,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 3,
+      "turns": 55,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 278,
+      "num_players": 3,
+      "winner": "Xavier Mayday",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 279,
+      "num_players": 3,
+      "winner": "Jim-Kong Un",
+      "winner_id": 0,
+      "turns": 36,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 280,
+      "num_players": 3,
+      "winner": "Jim-Kong Un",
+      "winner_id": 2,
+      "turns": 44,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 281,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 40,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 282,
+      "num_players": 4,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 283,
+      "num_players": 3,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 39,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 284,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 285,
+      "num_players": 6,
+      "winner": "Rest Herdogun",
+      "winner_id": 5,
+      "turns": 65,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 286,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 3,
+      "turns": 63,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 287,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 62,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 288,
+      "num_players": 5,
+      "winner": "Xavier Mayday",
+      "winner_id": 4,
+      "turns": 59,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 289,
+      "num_players": 3,
+      "winner": "Momo Ben Salami",
+      "winner_id": 2,
+      "turns": 62,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 290,
+      "num_players": 6,
+      "winner": "Gigi Bing",
+      "winner_id": 3,
+      "turns": 105,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 291,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 53,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 292,
+      "num_players": 5,
+      "winner": "Gigi Bing",
+      "winner_id": 4,
+      "turns": 104,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 293,
+      "num_players": 5,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 3,
+      "turns": 48,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 294,
+      "num_players": 3,
+      "winner": "Gigi Bing",
+      "winner_id": 0,
+      "turns": 39,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 295,
+      "num_players": 5,
+      "winner": "Rest Herdogun",
+      "winner_id": 2,
+      "turns": 57,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 296,
+      "num_players": 4,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 297,
+      "num_players": 4,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 56,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 298,
+      "num_players": 5,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 100,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 299,
+      "num_players": 3,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 41,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 300,
+      "num_players": 4,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 52,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 301,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 4,
+      "turns": 49,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 302,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 0,
+      "turns": 44,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 303,
+      "num_players": 5,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 66,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 304,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 2,
+      "turns": 128,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 305,
+      "num_players": 3,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 34,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 306,
+      "num_players": 4,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 1,
+      "turns": 97,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 307,
+      "num_players": 6,
+      "winner": "Borgia Muloni",
+      "winner_id": 1,
+      "turns": 145,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 308,
+      "num_players": 4,
+      "winner": "Xavier Mayday",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 309,
+      "num_players": 4,
+      "winner": "Ronald Dumb",
+      "winner_id": 0,
+      "turns": 72,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 310,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 38,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 311,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 0,
+      "turns": 48,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 312,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 43,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 313,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 43,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 314,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 1,
+      "turns": 49,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 315,
+      "num_players": 6,
+      "winner": "Melon Lust",
+      "winner_id": 3,
+      "turns": 141,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 316,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 156,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 317,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 0,
+      "turns": 27,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 318,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 3,
+      "turns": 68,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 319,
+      "num_players": 3,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 0,
+      "turns": 33,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 320,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 43,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 321,
+      "num_players": 3,
+      "winner": "Nicola Muyduro",
+      "winner_id": 0,
+      "turns": 24,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 322,
+      "num_players": 4,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 0,
+      "turns": 88,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 323,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 29,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 324,
+      "num_players": 5,
+      "winner": "Maryse Le Ben",
+      "winner_id": 4,
+      "turns": 59,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 325,
+      "num_players": 5,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 326,
+      "num_players": 5,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 4,
+      "turns": 39,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 327,
+      "num_players": 4,
+      "winner": "Jim-Kong Un",
+      "winner_id": 3,
+      "turns": 39,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 328,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 329,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 330,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 62,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 331,
+      "num_players": 3,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 34,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 332,
+      "num_players": 5,
+      "winner": "Nicola Muyduro",
+      "winner_id": 2,
+      "turns": 62,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 333,
+      "num_players": 5,
+      "winner": "Xavier Mayday",
+      "winner_id": 1,
+      "turns": 41,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 334,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 75,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 335,
+      "num_players": 4,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 76,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 336,
+      "num_players": 3,
+      "winner": "Ronald Dumb",
+      "winner_id": 0,
+      "turns": 33,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 337,
+      "num_players": 3,
+      "winner": "Viktoror Ban",
+      "winner_id": 1,
+      "turns": 40,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 338,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 0,
+      "turns": 44,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 339,
+      "num_players": 3,
+      "winner": "Jim-Kong Un",
+      "winner_id": 0,
+      "turns": 33,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 340,
+      "num_players": 6,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 85,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 341,
+      "num_players": 3,
+      "winner": "Casimir Spoutnik",
+      "winner_id": 2,
+      "turns": 47,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 342,
+      "num_players": 4,
+      "winner": "Melon Lust",
+      "winner_id": 1,
+      "turns": 65,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 343,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 22,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 344,
+      "num_players": 3,
+      "winner": "Gigi Bing",
+      "winner_id": 0,
+      "turns": 33,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 345,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 2,
+      "turns": 35,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 346,
+      "num_players": 3,
+      "winner": "Gigi Bing",
+      "winner_id": 2,
+      "turns": 47,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 347,
+      "num_players": 3,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 1,
+      "turns": 43,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 348,
+      "num_players": 6,
+      "winner": "Gigi Bing",
+      "winner_id": 5,
+      "turns": 137,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 349,
+      "num_players": 3,
+      "winner": "Viktoror Ban",
+      "winner_id": 2,
+      "turns": 23,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 350,
+      "num_players": 6,
+      "winner": "Ronald Dumb",
+      "winner_id": 0,
+      "turns": 72,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 351,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 4,
+      "turns": 52,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 352,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 2,
+      "turns": 57,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 353,
+      "num_players": 3,
+      "winner": "Rest Herdogun",
+      "winner_id": 2,
+      "turns": 59,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 354,
+      "num_players": 3,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 54,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 355,
+      "num_players": 4,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 37,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 356,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 3,
+      "turns": 118,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 357,
+      "num_players": 6,
+      "winner": "Nicola Muyduro",
+      "winner_id": 1,
+      "turns": 67,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 358,
+      "num_players": 6,
+      "winner": "Momo Ben Salami",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 359,
+      "num_players": 6,
+      "winner": "Jim-Kong Un",
+      "winner_id": 4,
+      "turns": 106,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 360,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 3,
+      "turns": 51,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 361,
+      "num_players": 5,
+      "winner": "Maryse Le Ben",
+      "winner_id": 4,
+      "turns": 109,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 362,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 27,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 363,
+      "num_players": 3,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 2,
+      "turns": 62,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 364,
+      "num_players": 3,
+      "winner": "Momo Ben Salami",
+      "winner_id": 0,
+      "turns": 33,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 365,
+      "num_players": 5,
+      "winner": "Melon Lust",
+      "winner_id": 4,
+      "turns": 49,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 366,
+      "num_players": 6,
+      "winner": "Bashir Al Hassid",
+      "winner_id": 2,
+      "turns": 68,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 367,
+      "num_players": 6,
+      "winner": "Gigi Bing",
+      "winner_id": 0,
+      "turns": 54,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 368,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 3,
+      "turns": 78,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 369,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 2,
+      "turns": 35,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 370,
+      "num_players": 6,
+      "winner": "Ronald Dumb",
+      "winner_id": 1,
+      "turns": 115,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 371,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 0,
+      "turns": 40,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 372,
+      "num_players": 3,
+      "winner": "Melon Lust",
+      "winner_id": 0,
+      "turns": 45,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 373,
+      "num_players": 4,
+      "winner": "Momo Ben Salami",
+      "winner_id": 3,
+      "turns": 91,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 374,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 1,
+      "turns": 34,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 375,
+      "num_players": 6,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 67,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 376,
+      "num_players": 4,
+      "winner": "Maryse Le Ben",
+      "winner_id": 0,
+      "turns": 40,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 377,
+      "num_players": 5,
+      "winner": "Borgia Muloni",
+      "winner_id": 4,
+      "turns": 89,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 378,
+      "num_players": 6,
+      "winner": "Ronald Dumb",
+      "winner_id": 4,
+      "turns": 40,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 379,
+      "num_players": 5,
+      "winner": "Momo Ben Salami",
+      "winner_id": 3,
+      "turns": 43,
+      "mentor_strat_value": 17
+    },
+    {
+      "sim_id": 380,
+      "num_players": 3,
+      "winner": "Rest Herdogun",
+      "winner_id": 2,
+      "turns": 38,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 381,
+      "num_players": 4,
+      "winner": "Borgia Muloni",
+      "winner_id": 2,
+      "turns": 58,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 382,
+      "num_players": 6,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 54,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 383,
+      "num_players": 3,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 1,
+      "turns": 34,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 384,
+      "num_players": 6,
+      "winner": "Ronald Dumb",
+      "winner_id": 1,
+      "turns": 73,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 385,
+      "num_players": 5,
+      "winner": "Xavier Mayday",
+      "winner_id": 0,
+      "turns": 65,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 386,
+      "num_players": 6,
+      "winner": "Ronald Dumb",
+      "winner_id": 2,
+      "turns": 62,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 387,
+      "num_players": 5,
+      "winner": "Viktoror Ban",
+      "winner_id": 4,
+      "turns": 64,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 388,
+      "num_players": 6,
+      "winner": "Ronald Dumb",
+      "winner_id": 4,
+      "turns": 106,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 389,
+      "num_players": 3,
+      "winner": "Gigi Bing",
+      "winner_id": 1,
+      "turns": 61,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 390,
+      "num_players": 4,
+      "winner": "Maryse Le Ben",
+      "winner_id": 1,
+      "turns": 45,
+      "mentor_strat_value": 25
+    },
+    {
+      "sim_id": 391,
+      "num_players": 4,
+      "winner": "Jim-Kong Un",
+      "winner_id": 0,
+      "turns": 60,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 392,
+      "num_players": 6,
+      "winner": "Xavier Mayday",
+      "winner_id": 2,
+      "turns": 44,
+      "mentor_strat_value": 18
+    },
+    {
+      "sim_id": 393,
+      "num_players": 4,
+      "winner": "Nicola Muyduro",
+      "winner_id": 3,
+      "turns": 43,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 394,
+      "num_players": 6,
+      "winner": "Aliocha Kalachenko",
+      "winner_id": 4,
+      "turns": 118,
+      "mentor_strat_value": 21
+    },
+    {
+      "sim_id": 395,
+      "num_players": 3,
+      "winner": "Blair Jolsonaro",
+      "winner_id": 0,
+      "turns": 27,
+      "mentor_strat_value": 19
+    },
+    {
+      "sim_id": 396,
+      "num_players": 5,
+      "winner": "Ronald Dumb",
+      "winner_id": 4,
+      "turns": 54,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 397,
+      "num_players": 6,
+      "winner": "Jim-Kong Un",
+      "winner_id": 5,
+      "turns": 95,
+      "mentor_strat_value": 15
+    },
+    {
+      "sim_id": 398,
+      "num_players": 3,
+      "winner": "Rest Herdogun",
+      "winner_id": 2,
+      "turns": 26,
+      "mentor_strat_value": 20
+    },
+    {
+      "sim_id": 399,
+      "num_players": 4,
+      "winner": "Viktoror Ban",
+      "winner_id": 0,
+      "turns": 56,
+      "mentor_strat_value": 20
+    }
+  ],
+  "mentor_wins": {
+    "Gigi Bing": 16,
+    "Blair Jolsonaro": 37,
+    "Bashir Al Hassid": 26,
+    "Nicola Muyduro": 40,
+    "Viktoror Ban": 27,
+    "Melon Lust": 29,
+    "Xavier Mayday": 28,
+    "Casimir Spoutnik": 21,
+    "Momo Ben Salami": 32,
+    "Rest Herdogun": 20,
+    "Maryse Le Ben": 18,
+    "Ronald Dumb": 29,
+    "Borgia Muloni": 33,
+    "Jim-Kong Un": 17,
+    "Aliocha Kalachenko": 27
+  },
+  "mentor_games": {
+    "Gigi Bing": 16,
+    "Blair Jolsonaro": 37,
+    "Bashir Al Hassid": 26,
+    "Nicola Muyduro": 40,
+    "Viktoror Ban": 27,
+    "Melon Lust": 29,
+    "Xavier Mayday": 28,
+    "Casimir Spoutnik": 21,
+    "Momo Ben Salami": 32,
+    "Rest Herdogun": 20,
+    "Maryse Le Ben": 18,
+    "Ronald Dumb": 29,
+    "Borgia Muloni": 33,
+    "Jim-Kong Un": 17,
+    "Aliocha Kalachenko": 27
+  },
+  "turn_stats_by_players": {
+    "5": [
+      61,
+      52,
+      46,
+      79,
+      48,
+      73,
+      52,
+      87,
+      41,
+      61,
+      94,
+      69,
+      43,
+      50,
+      40,
+      42,
+      26,
+      96,
+      26,
+      66,
+      80,
+      63,
+      53,
+      45,
+      122,
+      49,
+      43,
+      75,
+      73,
+      51,
+      46,
+      85,
+      47,
+      78,
+      52,
+      65,
+      42,
+      42,
+      52,
+      61,
+      57,
+      70,
+      50,
+      58,
+      51,
+      45,
+      55,
+      77,
+      101,
+      45,
+      41,
+      60,
+      57,
+      66,
+      38,
+      54,
+      74,
+      59,
+      41,
+      148,
+      49,
+      51,
+      53,
+      65,
+      81,
+      75,
+      71,
+      65,
+      67,
+      44,
+      61,
+      64,
+      49,
+      76,
+      78,
+      69,
+      64,
+      39,
+      82,
+      44,
+      63,
+      59,
+      53,
+      104,
+      48,
+      57,
+      100,
+      49,
+      66,
+      156,
+      68,
+      59,
+      45,
+      39,
+      45,
+      62,
+      62,
+      41,
+      57,
+      118,
+      109,
+      49,
+      78,
+      89,
+      43,
+      65,
+      64,
+      54
+    ],
+    "3": [
+      30,
+      48,
+      28,
+      49,
+      31,
+      500,
+      42,
+      48,
+      38,
+      39,
+      32,
+      55,
+      31,
+      22,
+      25,
+      31,
+      36,
+      28,
+      43,
+      41,
+      29,
+      45,
+      25,
+      51,
+      38,
+      40,
+      45,
+      43,
+      25,
+      38,
+      500,
+      53,
+      31,
+      27,
+      47,
+      23,
+      39,
+      500,
+      26,
+      29,
+      36,
+      28,
+      42,
+      37,
+      36,
+      39,
+      35,
+      500,
+      36,
+      36,
+      40,
+      33,
+      36,
+      92,
+      38,
+      34,
+      26,
+      33,
+      41,
+      66,
+      65,
+      36,
+      36,
+      44,
+      40,
+      39,
+      62,
+      62,
+      39,
+      41,
+      34,
+      38,
+      43,
+      43,
+      27,
+      33,
+      43,
+      24,
+      29,
+      34,
+      33,
+      40,
+      33,
+      47,
+      22,
+      33,
+      35,
+      47,
+      43,
+      23,
+      59,
+      54,
+      27,
+      62,
+      33,
+      35,
+      45,
+      34,
+      38,
+      34,
+      61,
+      27,
+      26
+    ],
+    "4": [
+      41,
+      43,
+      40,
+      44,
+      52,
+      46,
+      106,
+      36,
+      32,
+      36,
+      62,
+      42,
+      60,
+      61,
+      43,
+      101,
+      48,
+      60,
+      78,
+      50,
+      27,
+      78,
+      33,
+      55,
+      43,
+      45,
+      34,
+      83,
+      44,
+      50,
+      49,
+      41,
+      50,
+      67,
+      65,
+      44,
+      29,
+      36,
+      37,
+      500,
+      47,
+      42,
+      82,
+      30,
+      56,
+      33,
+      47,
+      28,
+      46,
+      42,
+      68,
+      42,
+      32,
+      60,
+      46,
+      38,
+      58,
+      42,
+      75,
+      47,
+      81,
+      47,
+      49,
+      54,
+      46,
+      65,
+      59,
+      98,
+      41,
+      55,
+      55,
+      60,
+      48,
+      60,
+      56,
+      52,
+      44,
+      97,
+      48,
+      72,
+      88,
+      39,
+      76,
+      44,
+      65,
+      37,
+      51,
+      40,
+      91,
+      40,
+      58,
+      45,
+      60,
+      43,
+      56
+    ],
+    "6": [
+      60,
+      48,
+      65,
+      77,
+      46,
+      73,
+      103,
+      68,
+      48,
+      87,
+      59,
+      45,
+      65,
+      79,
+      53,
+      101,
+      78,
+      47,
+      142,
+      58,
+      66,
+      75,
+      82,
+      146,
+      74,
+      73,
+      99,
+      84,
+      104,
+      42,
+      80,
+      77,
+      75,
+      61,
+      71,
+      65,
+      65,
+      40,
+      67,
+      94,
+      67,
+      64,
+      61,
+      89,
+      60,
+      48,
+      124,
+      50,
+      61,
+      61,
+      64,
+      55,
+      57,
+      57,
+      43,
+      81,
+      57,
+      57,
+      47,
+      69,
+      59,
+      52,
+      70,
+      46,
+      88,
+      44,
+      65,
+      105,
+      128,
+      145,
+      48,
+      49,
+      141,
+      61,
+      75,
+      85,
+      137,
+      72,
+      52,
+      67,
+      61,
+      106,
+      68,
+      54,
+      115,
+      67,
+      40,
+      54,
+      73,
+      62,
+      106,
+      44,
+      118,
+      95
+    ]
+  }
+}

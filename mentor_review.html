@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentor Balance Review</title>
+<style>
+  :root { color-scheme: light; --primary: #2563eb; --warn: #dc2626; --success: #16a34a; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 1000px; margin: 0; padding: 20px; background: #f9fafb; }
+  .section { background: white; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  h2 { color: var(--primary); border-bottom: 2px solid var(--primary); padding-bottom: 8px; }
+  h3 { color: #374151; margin-top: 16px; }
+  .issue { background: #fef2f2; border-left: 4px solid var(--warn); padding: 12px; margin: 8px 0; border-radius: 4px; }
+  .suggestion { background: #f0fdf4; border-left: 4px solid var(--success); padding: 12px; margin: 8px 0; border-radius: 4px; }
+  .balanced { background: #f0f9ff; border-left: 4px solid var(--primary); padding: 12px; margin: 8px 0; border-radius: 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e5e7eb; }
+  th { background: #f3f4f6; font-weight: 600; }
+  tr:hover { background: #f9fafb; }
+  .icon { display: inline-block; margin-right: 8px; }
+  .high { color: var(--warn); font-weight: 600; }
+  .balanced-text { color: var(--success); font-weight: 600; }
+  .metric { display: inline-block; background: #e5e7eb; padding: 2px 8px; border-radius: 12px; margin: 0 4px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>Autocracy Mentors: Balance & Consistency Review</h1>
+
+<div class="section">
+  <h2>🔴 Critical Issues</h2>
+
+  <div class="issue">
+    <strong>Capitalization Inconsistency</strong><br>
+    Mentor names and card types use mixed case:
+    <ul>
+      <li><code>justice</code> vs <code>Justice</code> (lines 4, 6, 11 use lowercase)</li>
+      <li><code>industrie</code> vs <code>Industrie</code> (lines 10, 2 inconsistent)</li>
+      <li><code>Armée</code> vs <code>Armee</code> (accented vs plain)</li>
+      <li><code>coup bas</code> vs <code>Coup Bas</code> (line 9 capitalized, others lowercase)</li>
+    </ul>
+    <strong>Fix:</strong> Standardize to <code>Justice, Industrie, Armée, Média, Politique, Coup Bas</code> (Title Case)
+  </div>
+
+  <div class="issue">
+    <strong>Ronald Dumb is Weaker by Design</strong><br>
+    Only mentor with <span class="metric">1 Coup Bas</span> in Revealed 2 (everyone else: 2).
+    This may be intentional, but creates an imbalance: fewer defensive options out of the gate.
+  </div>
+</div>
+
+<div class="section">
+  <h2>📊 Revealed 1 Distribution (Starting Resources)</h2>
+
+  <table>
+    <tr><th>Mentor</th><th>Revealed 1</th><th>Strategic Position</th></tr>
+    <tr><td>Gigi Bing</td><td><span class="high">9 Industrie</span></td><td>Economy powerhouse</td></tr>
+    <tr><td>Melon Lust</td><td><span class="high">9 Industrie</span></td><td>Economy powerhouse</td></tr>
+    <tr><td>Ronald Dumb</td><td>2 Média</td><td>Standard media</td></tr>
+    <tr><td>Jim-Kong Un</td><td>2 Média</td><td>Standard media</td></tr>
+    <tr><td>Borgia Muloni</td><td>2 Média</td><td>Standard media</td></tr>
+    <tr><td>Xavier Mayday</td><td>2 Média</td><td>Standard media</td></tr>
+    <tr><td>Bashir Al Hassid</td><td>2 Média</td><td>Standard media</td></tr>
+    <tr><td>Maryse Le Ben</td><td>2 Justice</td><td>Justice starter</td></tr>
+    <tr><td>Casimir Spoutnik</td><td>1 Justice</td><td>Minimal Justice</td></tr>
+    <tr><td>Rest Herdogun</td><td>1 Justice</td><td>Minimal Justice</td></tr>
+    <tr><td>Momo Ben Salami</td><td>1 Justice</td><td>Minimal Justice</td></tr>
+    <tr><td>Aliocha Kalachenko</td><td>1 Coup Bas</td><td>Unique: coup-focused</td></tr>
+  </table>
+
+  <div class="issue">
+    <strong>Homogeneity Problem:</strong> 5 mentors start with exactly <span class="metric">2 Média</span> (Ronald, Jim-Kong, Borgia, Xavier, Bashir).
+    This creates overlapping archetypes with minimal differentiation.
+  </div>
+
+  <div class="issue">
+    <strong>Extreme Power Outliers:</strong> Gigi & Melon both have <span class="metric">9 Industrie</span>.
+    These two are nearly identical except Hidden 1 (Justice vs Média). They dominate early economy.
+  </div>
+
+  <div class="issue">
+    <strong>Missing Armée & Politique:</strong> No mentor starts with Armée or Politique.
+    Armée is needed for win condition and defensive coups (Repression). This creates a dependency on trades/dice.
+  </div>
+
+  <div class="balanced">
+    <strong>Good Design:</strong> Justice starters (Maryse 2, Casimir/Rest/Momo with 1) provide rule-manipulation archetype.
+    Aliocha's sole Coup Bas is thematically unique.
+  </div>
+</div>
+
+<div class="section">
+  <h2>🎲 Hidden 1 Distribution (Reveal Bonus)</h2>
+
+  <table>
+    <tr><th>Card Type</th><th>Count</th><th>Mentors</th></tr>
+    <tr><td>Industrie</td><td>6 total</td><td>Casimir (5), Xavier (1 hidden 2)</td></tr>
+    <tr><td>Média</td><td>7 total</td><td>Rest (3), Borgia (3), Jim-Kong (2), Maryse (1), Aliocha (1 hidden 2)</td></tr>
+    <tr><td>Justice</td><td>4 total</td><td>Gigi (1), Momo (1), Bashir (1), Maryse (1)</td></tr>
+    <tr><td>Armée</td><td>2 total</td><td>Ronald (1), Xavier (1)</td></tr>
+    <tr><td>Politique</td><td>0</td><td>—</td></tr>
+  </table>
+
+  <div class="issue">
+    <strong>Armée is Severely Underrepresented:</strong> Only 2 Armée hidden (Ronald, Xavier).
+    Armée is critical for: (1) winning condition, (2) enabling Repression coups, (3) unlocking Jim-Kong/Bashir permanent abilities.
+    Current scarcity makes these strategies risky.
+  </div>
+
+  <div class="balanced">
+    <strong>Industrie Concentration:</strong> Casimir has massive 5 Industrie hidden. Combined with 1 Justice revealed,
+    he becomes an Industrie powerhouse on reveal—creates a distinct delayed-economy archetype.
+  </div>
+</div>
+
+<div class="section">
+  <h2>🎯 Hidden 2 & Usage Patterns</h2>
+
+  <table>
+    <tr><th>Type</th><th>Count</th><th>Mentors</th></tr>
+    <tr><td><strong>Named Coups (Attack-on-Reveal)</strong></td><td>2</td><td>Momo (Corruption), Aliocha (Blocus)</td></tr>
+    <tr><td><strong>Defensive Coups (Permanent)</strong></td><td>2</td><td>Jim-Kong (Repression), Bashir (Repression)</td></tr>
+    <tr><td><strong>Card Bonuses (Piocher)</strong></td><td>8</td><td>Gigi, Ronald, Casimir, Rest, Borgia, Xavier, Melon, Maryse</td></tr>
+  </table>
+
+  <div class="issue">
+    <strong>Defensive Coup Imbalance:</strong> Only Jim-Kong and Bashir have Permanent defensive coups.
+    Both require Armée to be effective (Repression protects from Révolte only while holding Armée).
+    Given Armée scarcity, this defense is conditional and unreliable.
+  </div>
+
+  <div class="balanced">
+    <strong>Good:</strong> Aggressive-on-reveal mentors (Momo, Aliocha) provide timing-based surprise strategies.
+  </div>
+</div>
+
+<div class="section">
+  <h2>⚖️ Strategic Balance Assessment</h2>
+
+  <h3>Identified Archetypes</h3>
+  <table>
+    <tr><th>Archetype</th><th>Mentors</th><th>Balance</th></tr>
+    <tr><td><strong>Economy Powerhouse</strong></td><td>Gigi, Melon</td><td><span class="high">Too similar; both dominate early</span></td></tr>
+    <tr><td><strong>Media Control</strong></td><td>Ronald, Jim-Kong, Borgia, Xavier, Bashir</td><td><span class="high">5 mentors; overlapping</span></td></tr>
+    <tr><td><strong>Justice Manipulation</strong></td><td>Casimir, Momo, Maryse, Rest</td><td class="balanced-text">Well differentiated</td></tr>
+    <tr><td><strong>Delayed Economy</strong></td><td>Casimir (5 Industrie reveal)</td><td class="balanced-text">Unique niche</td></tr>
+    <tr><td><strong>Aggressive Coup (Reveal)</strong></td><td>Momo, Aliocha</td><td class="balanced-text">Good timing variance</td></tr>
+    <tr><td><strong>Defense (Permanent)</strong></td><td>Jim-Kong, Bashir</td><td><span class="high">Armée-dependent; risky</span></td></tr>
+    <tr><td><strong>Coup-Starter</strong></td><td>Aliocha</td><td class="balanced-text">Unique position</td></tr>
+  </table>
+
+  <div class="issue">
+    <strong>Early-Game Power Disparity:</strong><br>
+    Gigi & Melon (9 Industrie) vs. most others (1–2 cards) creates a gap. Players must race economy
+    or pivot to coup-heavy play immediately to compete.
+  </div>
+
+  <div class="suggestion">
+    <strong>Armée Dependency Risk:</strong><br>
+    Several win strategies depend on Armée: (1) earning military influence, (2) unlocking Repression,
+    (3) using coups that target Armée holders. Only 2 Armée in hidden pool. Consider adding Armée to
+    at least one more mentor's starting or hidden hand.
+  </div>
+</div>
+
+<div class="section">
+  <h2>✅ Recommendations</h2>
+
+  <h3>Priority 1: Fix Capitalization</h3>
+  <ul>
+    <li>Standardize all card names to: <strong>Justice, Industrie, Armée, Média, Politique, Coup Bas</strong></li>
+    <li>Apply across all 6 columns consistently</li>
+  </ul>
+
+  <h3>Priority 2: Reduce Homogeneity</h3>
+  <div class="suggestion">
+    Consider changing one of the five 2-Média starters to a different card type:<br>
+    <ul>
+      <li><strong>Option A:</strong> Change Xavier Mayday from "2 Média" to "1 Armée" (fits libertarian economic power, diversifies Armée distribution)</li>
+      <li><strong>Option B:</strong> Change Borgia Muloni from "2 Média" to "1 Justice" (you already suggested this; keeps her Média heavy via Hidden 1)</li>
+      <li><strong>Option C:</strong> Change Ronald Dumb from "2 Média, 1 coup bas" to "1 Média, 1 Armée" to differentiate from Jim-Kong/Borgia</li>
+    </ul>
+  </div>
+
+  <h3>Priority 3: Clarify Ronald Dumb's Single Coup Bas</h3>
+  <div class="suggestion">
+    Is the "1 coup bas" (vs. everyone's 2) intentional weakness or a typo? If intentional, document why
+    (thematic narrative?). If not, change to "2 coup bas" to match others.
+  </div>
+
+  <h3>Priority 4: Address Armée Scarcity (Optional)</h3>
+  <div class="suggestion">
+    Consider adding Armée to one more mentor to support Repression/win-condition strategies:<br>
+    <ul>
+      <li><strong>Option:</strong> Give Bashir Al Hassid an Armée in Revealed 1 (fits militaristic dictator; supports his Repression permanent)</li>
+      <li><strong>Option:</strong> Give Rest Herdogun 1 Armée in Hidden 1 (currently has 3 Média; could balance to Média/Armée mix)</li>
+    </ul>
+  </div>
+
+  <h3>Priority 5: Evaluate Gigi & Melon Similarity</h3>
+  <div class="suggestion">
+    Both mentors have identical Revealed 1 (9 Industrie) + Revealed 2 (2 coup bas). Consider:<br>
+    <ul>
+      <li>Swap Melon's Hidden 1 from "3 Média" to "1 Armée" or another card</li>
+      <li>Or reduce one to 8 Industrie (still strong but distinct)</li>
+      <li>Or keep as-is if the intent is "parallel powerhouses with different hidden flavors"</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section">
+  <h2>📋 Summary</h2>
+  <p><strong>10 mentors, well-balanced archetypes overall, but:</strong></p>
+  <ul>
+    <li>✋ <strong>Spelling/capitalization must be standardized</strong> (blocks clarity)</li>
+    <li>⚠️ <strong>5 mentors with 2 Média:</strong> Too homogeneous; reduce to 3–4</li>
+    <li>⚠️ <strong>Gigi & Melon near-duplicates:</strong> Consider differentiation</li>
+    <li>⚠️ <strong>Armée is scarce:</strong> Only 2 hidden; consider +1 to support defensive/win strategies</li>
+    <li>✓ <strong>Justice archetype is strong & diverse</strong> (4 distinct mentors)</li>
+    <li>✓ <strong>Surprise-on-reveal coups add depth</strong> (Momo, Aliocha)</li>
+    <li>✓ <strong>Aliocha's coup-starter role is unique</strong></li>
+  </ul>
+</div>
+
+</body>
+</html>

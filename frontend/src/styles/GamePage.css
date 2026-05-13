@@ -1,0 +1,440 @@
+.game-page {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.game-header {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.game-header h1 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: #666;
+  font-weight: 500;
+}
+
+.game-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-leave {
+  padding: 10px 20px;
+  background-color: #f44;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-leave:hover {
+  background-color: #d33;
+  box-shadow: 0 4px 12px rgba(244, 68, 68, 0.3);
+}
+
+.game-over {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 30px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.game-over h2 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 2rem;
+}
+
+.game-over p {
+  margin: 0 0 30px 0;
+  color: #666;
+  font-size: 1.2rem;
+}
+
+.btn-primary {
+  padding: 12px 32px;
+  background-color: var(--color-primary);
+  color: white;
+  border: 2px solid var(--color-accent);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+  box-shadow: 0 8px 16px rgba(160, 46, 25, 0.2);
+}
+
+.game-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Players Section */
+.players-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.players-section h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.players-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.player-card {
+  border: 2px solid #eee;
+  border-radius: 8px;
+  padding: 16px;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.player-card:hover {
+  border-color: #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.player-card.current-player {
+  border-color: var(--color-accent);
+  background: #fff5f5;
+  box-shadow: 0 4px 12px rgba(160, 46, 25, 0.2);
+}
+
+.player-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.player-mentor {
+  font-size: 0.95rem;
+  color: #667eea;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.player-influence {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+.influence-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.influence-type {
+  color: #666;
+  font-weight: 500;
+}
+
+.influence-count {
+  background: var(--color-primary);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  min-width: 35px;
+  text-align: center;
+  border: 1px solid var(--color-accent);
+}
+
+/* Influence type specific colors */
+.influence-item:has(.influence-type:contains("Industrie")) .influence-count {
+  background: var(--color-industrie);
+  color: #333;
+}
+
+.influence-item:has(.influence-type:contains("Média")) .influence-count {
+  background: var(--color-media);
+  color: #333;
+}
+
+.influence-item:has(.influence-type:contains("Justice")) .influence-count {
+  background: var(--color-justice);
+  color: #333;
+}
+
+.influence-item:has(.influence-type:contains("Armée")) .influence-count {
+  background: var(--color-armee);
+  color: #333;
+}
+
+.influence-item:has(.influence-type:contains("Politique")) .influence-count {
+  background: var(--color-politique);
+  color: #333;
+}
+
+.player-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 12px;
+}
+
+.current-indicator {
+  color: var(--color-accent);
+  font-weight: 700;
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Game Actions Section */
+.game-actions-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.game-actions-section h2 {
+  margin: 0 0 24px 0;
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.current-player-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.btn-large {
+  padding: 16px 24px;
+  background-color: var(--color-primary);
+  color: white;
+  border: 2px solid var(--color-accent);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.btn-large:hover:not(:disabled) {
+  background-color: var(--color-primary-dark);
+  box-shadow: 0 8px 16px rgba(160, 46, 25, 0.2);
+}
+
+.btn-large:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.trade-section {
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+}
+
+.trade-section h3 {
+  margin: 0 0 16px 0;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.trade-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trade-form select,
+.trade-form input {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.trade-form select:focus,
+.trade-form input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.trade-form select:disabled,
+.trade-form input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  padding: 10px 16px;
+  background-color: var(--color-secondary);
+  color: white;
+  border: 2px solid var(--color-secondary-dark);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin-top: 8px;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--color-secondary-dark);
+  box-shadow: 0 4px 12px rgba(74, 74, 74, 0.3);
+}
+
+.btn-secondary:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.waiting-turn {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.waiting-turn p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.error-message {
+  background-color: #fee;
+  border-left: 4px solid #f44;
+  color: #c33;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+  font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .game-container {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .game-page {
+    padding: 10px;
+  }
+
+  .game-header {
+    padding: 16px 20px;
+  }
+
+  .game-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+  }
+
+  .game-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .players-section,
+  .game-actions-section {
+    padding: 16px;
+  }
+
+  .player-influence {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .btn-large {
+    padding: 12px 16px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .game-header h1 {
+    font-size: 1.2rem;
+  }
+
+  .players-section h2,
+  .game-actions-section h2 {
+    font-size: 1.2rem;
+  }
+
+  .player-card {
+    padding: 12px;
+  }
+
+  .player-name {
+    font-size: 1rem;
+  }
+
+  .btn-large,
+  .btn-primary,
+  .btn-secondary {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .trade-form {
+    gap: 10px;
+  }
+}
